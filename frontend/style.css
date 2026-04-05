@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #343541;
+  color: white;
+}
+
+/* Container */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header */
+.chat-header {
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  background-color: #202123;
+  border-bottom: 1px solid #444;
+}
+
+/* Chat Area */
+.chat-box {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Messages */
+.user, .bot {
+  max-width: 70%;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border-radius: 10px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* User Message (Right side) */
+.user {
+  background-color: #19c37d;
+  color: black;
+  align-self: flex-end;
+}
+
+/* Bot Message (Left side) */
+.bot {
+  background-color: #444654;
+  align-self: flex-start;
+}
+
+/* Input Area */
+.input-area {
+  display: flex;
+  padding: 12px;
+  background-color: #40414f;
+  border-top: 1px solid #555;
+}
+
+/* Input Box */
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background-color: #343541;
+  color: white;
+}
+
+/* Buttons */
+.send-btn, .mic-btn {
+  margin-left: 10px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Send Button */
+.send-btn {
+  background-color: #19c37d;
+  color: black;
+}
+
+/* Mic Button */
+.mic-btn {
+  background-color: #565869;
+  color: white;
+}
+
+/* Hover Effects */
+.send-btn:hover {
+  background-color: #15a86c;
+}
+
+.mic-btn:hover {
+  background-color: #6b6d7c;
+}
+
+/* Scrollbar (optional clean look) */
+.chat-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
+
+textarea {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  resize: none;
+  background-color: #343541;
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.new-chat-btn {
+  float: right;
+  padding: 6px 10px;
+  background-color: #8e9190;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.new-chat-btn:hover {
+  background-color: #15a86c;
+}
